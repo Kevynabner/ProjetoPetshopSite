@@ -252,3 +252,24 @@
         margin: 0;
     }
 }
+/* === COLE ISSO NA ÚLTIMA LINHA DO SEU CSS === */
+
+@media (max-width: 992px) {
+    .carousel-item img {
+        width: 100% !important;
+        height: auto !important;
+        max-height: none !important;
+        object-fit: contain !important;
+        border-radius: 20px;
+        margin-top: 80px;
+    }
+}
+
+@media (max-width: 600px) {
+    .carousel-item img {
+        width: 100% !important;
+        height: auto !important;
+        border-radius: 12px;
+        margin-top: 70px;
+    }
+}
