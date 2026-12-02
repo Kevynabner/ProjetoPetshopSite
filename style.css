@@ -152,3 +152,103 @@
 .rodape span {
     color: #fa3f06;
 }
+/* ================= RESPONSIVIDADE (TABLETS E CELULARES) ================= */
+
+@media (max-width: 992px) {
+    .carousel-item img {
+        width: 100%;
+        height: 380px;
+        object-fit: cover;
+        border-radius: 25px;
+        margin-top: 80px;
+    }
+
+    .carousel-inner p {
+        width: 85%;
+        margin-bottom: 60px;
+    }
+
+    .cards-servicos {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .cadastro,
+    .secao-adocao {
+        flex-direction: column;
+        margin-left: 20px;
+        margin-right: 20px;
+        text-align: center;
+    }
+
+    .menu-cadastro,
+    .nossos-servicos {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .adocao img {
+        width: 100%;
+        max-width: 400px;
+        height: 400px;
+        object-fit: cover;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .carousel-item img {
+        height: 240px;
+        border-radius: 15px;
+        margin-top: 70px;
+    }
+
+    .carousel-inner h2 {
+        justify-content: center;
+        text-align: center;
+        font-size: 1.4rem;
+    }
+
+    .carousel-inner p {
+        width: 100%;
+        margin-bottom: 20px;
+        text-align: center;
+        font-size: 0.9rem;
+    }
+
+    .menu-cadastro,
+    .nossos-servicos,
+    .cadastro,
+    .secao-adocao {
+        margin-left: 15px;
+        margin-right: 15px;
+        padding: 15px;
+    }
+
+    .row {
+        padding: 15px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+
+    .adocao img {
+        height: 300px;
+    }
+
+    .rodape {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .rodape h4 {
+        margin: 0;
+    }
+}
